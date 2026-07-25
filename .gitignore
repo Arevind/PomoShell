@@ -1,0 +1,9 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.test-tmp/
+.venv/
+pomoshell.db
+*.sqlite3
